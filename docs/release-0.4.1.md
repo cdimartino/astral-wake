@@ -5,6 +5,7 @@
 - Enemy attacks sound distinct from ward. A kill ends with a short hull collapse; clearing an encounter adds a quieter, brief minor-toned response.
 - Voyage victory is a widening hull resonance without a fanfare. Defeat keeps its descending phrase, at about half the previous length, with a spacious undertone.
 - The disliked low bowed sound has been replaced across the factory bank. The distinct knock-and-string response for the Glass Beyond guardian is unchanged.
+- Astral Wake can share voyage and performance telemetry through Glitchless. You can turn sharing off in Settings.
 
 This update retains the voyage, combat controls, save format, and balance of 0.4.0. The public app uses the regular **Astral Wake** save folder; the separately installed **Audio Preview** uses its own.
 

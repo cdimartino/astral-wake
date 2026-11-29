@@ -1,6 +1,6 @@
 cask "astral-wake" do
   version "0.4.1"
-  sha256 "91e7155ff22ef88a20b21c4dae79c7dab19fdc3c312ea9deef0930fa8416d344"
+  sha256 "549c9a3e538f942077f05219d2aa7e329806303ef17db3edd340f6e62a526bae"
 
   url "https://github.com/cdimartino/astral-wake/releases/download/v#{version}/Astral-Wake-#{version}-macos.zip"
   name "Astral Wake"
